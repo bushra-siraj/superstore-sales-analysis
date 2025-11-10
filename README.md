@@ -33,5 +33,5 @@ This project analyzes Superstore retail sales data using Microsoft Excel to unco
 
 ---
 
-**👩🔍 Author**
+### 🧑‍💻 Author
 **Bushra Siraj**  
